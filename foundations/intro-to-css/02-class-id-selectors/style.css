@@ -1,6 +1,6 @@
-p {
-    background-color: pink;
-    font-family: 'verdana'
+.odd {
+background-color: lightpink;
+font-family: Verdana, "DejaVu Sans", sans-serif;
 }
 
 #two {
@@ -8,12 +8,11 @@ p {
     font-size: 36px;
 }
 
-#three {
+.adjust-font-size {
     font-size: 24px;
 }
 
 #four {
     background-color: lightgreen;
-    font-size: 24px;
     font-weight: bold;
 }
